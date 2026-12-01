@@ -3,7 +3,7 @@
 1. You have a running AWS EC2 instance.
 2. You have a docker image ```<your-docker-hub-account>/jenkins_dind```
 3. You have a running container ```jenkins_dind```
-4. You have set up your personal public repo from exercise ```03\02_Exercises\a02```.
+4. You have set up your personal public repo from exercise ```03\02_Exercises\02```.
 5. Previous exercises has been finished successfully.
 
 ### Tasks

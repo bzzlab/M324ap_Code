@@ -1,5 +1,7 @@
 /*
-Pipeline Part 04 Exercise a02
+Pipeline Part 04 Exercise 02
+Example for docker pipeline only with build
+Do not forget to install "Docker Pipeline" plugin!
 */
 pipeline {
   environment {
@@ -8,24 +10,25 @@ pipeline {
     // this is the key in Jenkins
 //??
   }
-  agent any
+  //Any agent
+//??
   stages {
     stage('Cloning Repo') {
-            steps {
-              script {
+//??
+//??
                   //your repo branch
 //??
                   //your public repo
 //??
-           }
-         }
+//??
+//??
     }
     stage('Building image') {
-      steps{
-        script {
 //??
-        }
-      }
+//??
+//??
+//??
+//??
     }
   }
 }

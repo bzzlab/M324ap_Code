@@ -6,5 +6,5 @@
 4. Previous exercises has been finished successfully.
 ### Tasks
 1. Extend Jenkins container pipeline in order to run the prepared 
-unit tests from ```03/02_Exercises/a02``` exercise.  
+unit tests from ```03/02_Exercises/02``` exercise.  
 2. Check the console output message if you receive errors.

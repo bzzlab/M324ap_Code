@@ -1,5 +1,9 @@
 /*
-Pipeline Part 04 Exercise a03
+Pipeline Part 04 Exercise 03
+
+Example full docker pipeline
+Do not forget to install "Docker Pipeline" and Node.js plugin!
+Node.js plugin should be configured in Jenkins tools {nodejs "node"}
 */
 pipeline {
   environment {
@@ -8,59 +12,62 @@ pipeline {
     // this is the key in Jenkins
 //??
   }
-  agent any
+  //Any agent
+//??
+  //Use installed and configured nodejs plugin
+//??
   stages {
     stage('Cloning Repo') {
-            steps {
-              script {
+//??
+//??
                   //your repo branch
 //??
                   //your public repo
 //??
-           }
-         }
+//??
+//??
     }
     stage('Building image') {
-      steps{
-        script {
 //??
-        }
-      }
+//??
+//??
+//??
+//??
     }
 
     stage('Install jest-cli') {
-      steps {
 //??
-     }
+//??
+//??
     }
 
     stage('Install dependencies') {
-      steps {
 //??
-      }
+//??
+//??
     }
 
     stage('Run container for testing') {
-      steps {
 //??
-      }
+//??
+//??
     }
     stage('Test') {
-      steps {
 //??
-      }
+//??
+//??
     }
 
     stage('Remove traffic container') {
-      steps{
 //??
-      }
+//??
+//??
     }
 
     stage('Remove Unused docker image') {
-      steps{
 //??
-      }
+//??
+//??
     }
   }
 }
